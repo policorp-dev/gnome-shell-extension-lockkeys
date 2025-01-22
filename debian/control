@@ -1,7 +1,7 @@
 Source: gnome-shell-extension-lockkeys
-Section: unknown
+Section: gnome
 Priority: optional
-Maintainer: usuario <usuario@unknown>
+Maintainer: Edson Juliano Drosdeck <edson@policorp.com.br>
 Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
@@ -15,5 +15,8 @@ Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
-Description: <insert up to 60 chars description>
- <Insert long description, indented with spaces.>
+Provides: gnome-shell-extension-lock-keys
+Conflicts: gnome-shell-extension-lock-keys
+Replaces: gnome-shell-extension-lock-keys
+Description: Notifica ao pressionar o CapsLock e o NumLock.
+ Notifica ao pressionar o CapsLock e o NumLock.
