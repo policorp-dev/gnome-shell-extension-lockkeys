@@ -1,0 +1,78 @@
+# Lithuanian translations for PACKAGE package.
+# Copyright (C) 2013 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Kazimieras Vaina <kazimieras.vaina@gmail.com>, 2013.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2013-05-23 00:01+0200\n"
+"PO-Revision-Date: 2013-05-24 23:36+0300\n"
+"Last-Translator: Kazimieras Vaina <kazimieras.vaina@gmail.com>\n"
+"Language-Team: Lithuanian\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n"
+"%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: prefs.js:28
+msgid "Indicator Style"
+msgstr "Indikatoriaus Stilius"
+
+#: prefs.js:28
+msgid "Change indicator display options"
+msgstr "Keisti indikatoriaus rodymo būdą"
+
+#: prefs.js:29
+msgid "Notifications Only"
+msgstr "Tik pranešimai"
+
+msgid "Num-Lock Only"
+msgstr "Tik Num-Lock"
+
+#: prefs.js:29
+msgid "Caps-Lock Only"
+msgstr "Tik Caps-Lock"
+
+#: prefs.js:29
+msgid "Both"
+msgstr "Abu"
+
+#: prefs.js:29
+msgid "Show/Hide"
+msgstr "Rodyti/Slėpti"
+
+msgid "Show/Hide Caps-Lock Only"
+msgstr "Rodyti/Slėpti tik Caps-Lock"
+
+#: prefs.js:30
+msgid "Notifications"
+msgstr "Pranešimai"
+
+#: prefs.js:30
+msgid "Show notifications when state changes"
+msgstr "Rodyti iššokančius pranešimus kai pasikeičia būsena"
+
+#: extension.js:78 extension.js:152
+msgid "Num Lock"
+msgstr "Num Lock"
+
+#: extension.js:82 extension.js:158
+msgid "Caps Lock"
+msgstr "Caps Lock"
+
+#: extension.js:87
+msgid "Settings"
+msgstr "Nustatymai"
+
+msgid "On"
+msgstr "Įjungta"
+
+msgid "Off"
+msgstr "Išjungta"
+
+msgid "Compact"
+msgstr "Viršuje"
