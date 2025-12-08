@@ -1,3 +1,9 @@
+gnome-shell-extension-lockkeys (1.0.Policorp-3) stable; urgency=medium
+
+  * Add traduçoes pendentes
+
+ -- Lucas Salles <lucas.salles@policorp.com.br>  Mon, 17 Mar 2025 14:55:55 -0300
+
 gnome-shell-extension-lockkeys (1.0.Policorp-2) stable; urgency=medium
 
   * Add suporte ao gnome 48
