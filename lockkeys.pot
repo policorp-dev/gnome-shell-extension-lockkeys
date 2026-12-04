@@ -3,10 +3,12 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-
+#, fuzzy
+msgid ""
+msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-09-26 11:26+0200\n"
+"POT-Creation-Date: 2025-10-03 20:50+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,85 +17,74 @@
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: extension.js:97 extension.js:147
+#: extension.js:79 extension.js:128 prefs.js:48
 msgid "Num Lock"
 msgstr ""
 
-#: extension.js:100 extension.js:154
+#: extension.js:82 extension.js:134 prefs.js:31
 msgid "Caps Lock"
 msgstr ""
 
-#: extension.js:104
+#: extension.js:86 prefs.js:22
 msgid "Settings"
 msgstr ""
 
-#: extension.js:213
+#: extension.js:254
 msgid "On"
 msgstr ""
 
-#: extension.js:212 prefs.js:43
+#: extension.js:254 prefs.js:78 prefs.js:108
 msgid "Off"
 msgstr ""
 
-#: prefs.js:33
-msgid "Indicator Style"
-msgstr ""
-
-#: prefs.js:33
+#: prefs.js:23
 msgid "Change indicator display options"
 msgstr ""
 
-#: prefs.js:34
-msgid "Num-Lock Only"
+#: prefs.js:32
+msgid "Options for Caps Lock key"
 msgstr ""
 
-#: prefs.js:35
-msgid "Caps-Lock Only"
+#: prefs.js:49
+msgid "Options for Num Lock key"
 msgstr ""
 
-#: prefs.js:36
-msgid "Both"
-msgstr ""
-
-#: prefs.js:37
-msgid "Show/Hide"
-msgstr ""
-
-#: prefs.js:39
-msgid "Show/Hide Caps-Lock Only"
-msgstr ""
-
-#: prefs.js:40
+#: prefs.js:75 prefs.js:105
 msgid "Notifications"
 msgstr ""
 
-#: prefs.js:40
+#: prefs.js:76 prefs.js:106
 msgid "Show notifications when state changes"
 msgstr ""
 
-#: prefs.js:42
+#: prefs.js:79 prefs.js:109
 msgid "Compact"
 msgstr ""
 
-#: prefs.js:43
+#: prefs.js:80 prefs.js:110
 msgid "Osd"
 msgstr ""
 
-#: schemas/org.gnome.shell.extensions.lockkeys.gschema.xml:6
-msgid "Show notifications when key state changes"
+#: prefs.js:87 prefs.js:117
+msgid "Top Bar Indicator"
 msgstr ""
 
-#: schemas/org.gnome.shell.extensions.lockkeys.gschema.xml:7
-msgid "Set false to suppress num-lock or caps-lock state change notifications"
+#: prefs.js:88
+msgid "Show Caps Lock indicator in the top bar"
 msgstr ""
 
-#: schemas/org.gnome.shell.extensions.lockkeys.gschema.xml:12
-msgid "Indicator style"
+#: prefs.js:90 prefs.js:120
+msgid "Never"
 msgstr ""
 
-#: schemas/org.gnome.shell.extensions.lockkeys.gschema.xml:13
-msgid ""
-"Set numlock value to display only num-lock indicator, set capslock value to "
-"display only caps-lock indicator, or both for both. Set show-hide, to "
-"display corresponding indicator icons only when on."
+#: prefs.js:91 prefs.js:121
+msgid "When Active"
+msgstr ""
+
+#: prefs.js:92 prefs.js:122
+msgid "Always"
+msgstr ""
+
+#: prefs.js:118
+msgid "Show Num Lock indicator in the top bar"
 msgstr ""

@@ -73,7 +73,3 @@ msgstr "Ligado"
 #: extension.js:217
 msgid "Off"
 msgstr "Desligado"
-
-#:prefs.js:42
-msgid "Show/Hide Caps-Lock Only"
-msgstr "Mostrar/Ocultar Caps-Lock somente"

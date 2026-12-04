@@ -3,20 +3,16 @@ Section: gnome
 Priority: optional
 Maintainer: Edson Juliano Drosdeck <edson@policorp.com.br>
 Rules-Requires-Root: no
-Build-Depends:
- debhelper-compat (= 13),
+Build-Depends: debhelper-compat (= 13), libglib2.0-bin, gettext
 Standards-Version: 4.7.0
-Homepage: <insert the upstream URL, if relevant>
-#Vcs-Browser: https://salsa.debian.org/debian/gnome-shell-extension-lockkeys
-#Vcs-Git: https://salsa.debian.org/debian/gnome-shell-extension-lockkeys.git
+Homepage: https://github.com/kazysmaster/gnome-shell-extension-lockkeys
 
 Package: gnome-shell-extension-lockkeys
-Architecture: any
-Depends:
- ${shlibs:Depends},
- ${misc:Depends},
+Architecture: all
+Depends: ${misc:Depends}, gnome-shell (>= 45~), gnome-shell (<< 52~)
 Provides: gnome-shell-extension-lock-keys
 Conflicts: gnome-shell-extension-lock-keys
 Replaces: gnome-shell-extension-lock-keys
-Description: Notifica ao pressionar o CapsLock e o NumLock.
- Notifica ao pressionar o CapsLock e o NumLock.
+Description: Caps Lock and Num Lock indicators for GNOME Shell
+ Displays the state of Caps Lock and Num Lock in the GNOME Shell panel
+ and provides configurable notifications when their state changes.
